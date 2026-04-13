@@ -10,7 +10,7 @@ authors = [{name = "Secure Renewals", email = "security@example.com"}]
 requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.115.0",
-    "uvicorn[standard]>=0.30.0",
+    "uvicorn[standard]>=0.44.0",
     "pydantic-settings>=2.6.1",
     "SQLAlchemy>=2.0.34",
     "asyncpg>=0.29.0",
